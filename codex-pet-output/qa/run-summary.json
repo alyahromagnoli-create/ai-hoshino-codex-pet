@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "pet_id": "ai-hoshino-codex-pet",
+  "run_dir": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output",
+  "spritesheet": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output\\final\\spritesheet.webp",
+  "validation": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output\\final\\validation.json",
+  "contact_sheet": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output\\qa\\contact-sheet.png",
+  "review": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output\\qa\\review.json",
+  "preview_dir": "D:\\workspace\\codex_pet_ai_hoshino\\codex-pet-output\\qa\\previews",
+  "package": "D:\\workspace\\.codex\\pets\\ai-hoshino-codex-pet",
+  "animation_source": "Remotion key-pose frame sequence"
+}

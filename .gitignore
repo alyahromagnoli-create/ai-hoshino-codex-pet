@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Remotion / Node dependencies and generated bundles
+remotion/node_modules/
+remotion/.bundle/
+remotion/.cache/
+remotion/public/poses/
+
+# Generated build intermediates
+codex-pet-output/remotion-frames/
+codex-pet-output/frames/
+codex-pet-output/final/spritesheet.png
+
+# Keep the final WebP atlas and QA summaries/previews committed.
+!codex-pet-output/final/spritesheet.webp
+!codex-pet-output/final/validation.json
+!codex-pet-output/qa/

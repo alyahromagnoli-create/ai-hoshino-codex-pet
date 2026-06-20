@@ -1,0 +1,77 @@
+{
+  "id": "ai-hoshino-codex-pet",
+  "name": "Ai Hoshino Codex Pet",
+  "version": "1.0.0",
+  "selectedBaseReference": "assets/source/ai-reference-02-wink-gun.jpg",
+  "supportingReferences": [
+    "assets/source/ai-reference-01-hands-up.jpg",
+    "assets/source/ai-reference-03-double-v.jpg"
+  ],
+  "assets": {
+    "defaultPng": "assets/processed/ai-hoshino-pet.png",
+    "defaultWebp": "assets/processed/ai-hoshino-pet.webp",
+    "keyPosePngs": [
+      "assets/processed/ai-hoshino-pet-hands-up.png",
+      "assets/processed/ai-hoshino-pet.png",
+      "assets/processed/ai-hoshino-pet-heart.png",
+      "assets/processed/ai-hoshino-pet-double-v.png",
+      "assets/processed/ai-hoshino-pet-bunny.png",
+      "assets/processed/ai-hoshino-pet-failed.png"
+    ],
+    "keyPoseContactSheet": "key-poses/key-pose-contact-sheet.png",
+    "preview": "assets/processed/ai-hoshino-pet-preview.png",
+    "cleanedSource": "assets/processed/ai-hoshino-pet-source-cleaned.png",
+    "remotionFrames": "codex-pet-output/remotion-frames",
+    "codexSpritesheet": "codex-pet-output/final/spritesheet.webp",
+    "codexPetJson": "D:\\workspace\\.codex\\pets\\ai-hoshino-codex-pet\\pet.json"
+  },
+  "actions": [
+    {
+      "letter": "A",
+      "label": "Stage Cheer",
+      "animation": "Idol hop and greeting motion for waving and jumping states."
+    },
+    {
+      "letter": "B",
+      "label": "Star-Eye Wink",
+      "animation": "Default idle keeps the wink and star-eye expression with subtle breathing."
+    },
+    {
+      "letter": "C",
+      "label": "Heart Charm",
+      "animation": "Generated heart-hands key pose is used inside idle, jumping, working, failed recovery, and review transitions."
+    },
+    {
+      "letter": "D",
+      "label": "Bunny Accessory",
+      "animation": "Generated bunny-accessory focus key pose is used for waiting, waving, directional movement, and review transitions."
+    },
+    {
+      "letter": "E",
+      "label": "Failed Recovery",
+      "animation": "Generated sad recovery key pose drives the failed state before returning to heart and idle poses."
+    },
+    {
+      "letter": "F",
+      "label": "Waiting Approval",
+      "animation": "Expectant tilt while waiting for user input."
+    },
+    {
+      "letter": "G",
+      "label": "Working Focus",
+      "animation": "Focused processing loop for running state, without literal jogging."
+    },
+    {
+      "letter": "H",
+      "label": "Selfie Close-Up",
+      "animation": "Slight close-up and head tilt for review/selfie state."
+    }
+  ],
+  "notes": [
+    "Reference 02 is the selected source of truth.",
+    "Bottom-right watermark is removed before subject extraction.",
+    "Heart, bunny accessory, and failed recovery were generated as separate key-pose images before animation.",
+    "Remotion renders the final transparent PNG frame sequence, which is then split into Codex pet rows before atlas composition.",
+    "Generated package root stays under D:\\workspace unless the user explicitly asks to copy it to the Codex C drive pets directory."
+  ]
+}

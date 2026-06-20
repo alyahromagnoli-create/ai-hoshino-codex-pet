@@ -1,0 +1,6 @@
+{
+  "id": "ai-hoshino-codex-pet",
+  "displayName": "Ai Hoshino Codex Pet",
+  "description": "A Codex pet based on the approved chibi Ai Hoshino reference, with Remotion-rendered key-pose animations for idol, heart, bunny accessory, failed, waiting, work, and review states.",
+  "spritesheetPath": "spritesheet.webp"
+}
